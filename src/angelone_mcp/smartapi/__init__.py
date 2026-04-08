@@ -1,0 +1,1 @@
+"""SmartAPI client wrapper for Angel One MCP."""

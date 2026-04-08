@@ -1,0 +1,13 @@
+{
+  "api_key": "YOUR_API_KEY",
+  "client_code": "YOUR_CLIENT_CODE",
+  "password": "YOUR_PASSWORD",
+  "totp_secret": "YOUR_TOTP_SECRET_OPTIONAL",
+  "notes": [
+    "Get your API key from https://smartapi.angelone.in/",
+    "Client code is your Angel One trading account ID",
+    "Password is your Angel One trading password",
+    "TOTP secret is optional - enables auto-OTP generation",
+    "To get TOTP secret: Enable 2FA on Angel One app, then copy the secret key"
+  ]
+}

@@ -1,0 +1,1 @@
+"""Secure credential storage for Angel One MCP."""
